@@ -1,30 +1,15 @@
-# Caught Red-Handed: The Guilty Cat
+# That'll Be $4.50
 
 [![make.fun](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d.svg)](https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 [![Rank](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/qolbyadha14/guilty-cat/rank.svg)](https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 [![Reward](https://make.fun/badge/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d/qolbyadha14/guilty-cat/reward.svg)](https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d)
 
-One PNG of a dramatically guilty cat, drawn by a deterministic
-stdlib-only Python program (own rasteriser, zlib PNG writer, no
-Pillow, no network, no random, no clock).
+A waiter cat in apron and bowtie stands beside the coffee mug it just
+knocked over, paw still dripping, eyes darting at the spill — and
+presents the bill anyway: "THAT'LL BE $4.50".
 
-## Entry (v1)
+Deterministic, stdlib-only Python 3 program. `main.py` draws the scene
+with a small supersampling rasteriser and writes a 1024x1024 PNG to
+`MAKEFUN_OUTPUT_DIR` (or `/output`, else the current directory).
 
-The cat investigates its own crime scene: detective cap, magnifying
-glass, evidence markers 1 (the knocked-over mug), 2 (the coffee
-pawprints), 3 (its own dripping paw) — eyes sliding sideways, one
-sweat drop confessing. The investigation is ongoing.
-
-1024×1024 PNG, well under the 1 MiB gate.
-
-## Run
-
-```sh
-python3 main.py
-```
-
-Writes `entry.png` to `/output` (or `$MAKEFUN_OUTPUT_DIR`).
-
-## Bounty
-
-[Caught Red-Handed: The Guilty Cat](https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d) on [make.fun](https://make.fun).
+Entry for [Caught Red-Handed: The Guilty Cat](https://make.fun/c/u-vinzsenzo-caught-red-handed-the-guilty-cat-c8f68b0d) on [make.fun](https://make.fun).
